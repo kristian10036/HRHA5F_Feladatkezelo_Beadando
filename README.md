@@ -23,7 +23,10 @@ HRHA5F_KovácsKrisztián_Beadandó/
 ├── docker-compose.yml
 └── README.md
 ```
+## Letöltés
 
+git clone https://github.com/kristian10036/HRHA5F_Feladatkezelo_Beadando.git
+ 
 ## Lokális futtatás VS Code-ból
 
 A projekt **Python 3.13** verzióval lett ellenőrizve.
