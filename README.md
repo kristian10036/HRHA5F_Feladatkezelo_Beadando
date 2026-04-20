@@ -1,6 +1,6 @@
 # Feladatkezelő
 
- A webalkalmazás tartalmaz felhasználói regisztrációt, bejelentkezést, JWT-alapú hitelesítést, feladatkezelést, statisztikai összegzést, PostgreSQL adatbázist, Dockeres futtatást és automatizált teszteket.
+A webalkalmazás tartalmaz felhasználói regisztrációt, bejelentkezést, JWT alapú hitelesítést, feladatkezelést, statisztikai összegzést, PostgreSQL adatbázist, Dockeres futtatást és automatizált teszteket.
 
 ## Technológiák
 
@@ -56,11 +56,18 @@ ALGORITHM=HS256
 ACCESS_TOKEN_EXPIRE_MINUTES=10080
 ```
 
-### 3. Backend indítása
+### 3. Backend és Frontend indítása
 
 ```bash
 cd backend
 py -3.13 -m uvicorn app.main:app --reload
+```
+másik terminálban frontend könyvtárból
+
+```bash
+cd frontend
+npm install
+npm run dev
 ```
 
 ### 4. Tesztek futtatása
